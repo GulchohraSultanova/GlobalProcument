@@ -1,0 +1,1085 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\concreters\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\concreters\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\presentation\\globalprocurement.webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|solutionrelative:presentation\\globalprocurement.webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\presentation\\globalprocurement.webapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|solutionrelative:presentation\\globalprocurement.webapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\abstracts\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\abstracts\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\user\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\user\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\concreters\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\concreters\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\presentation\\globalprocurement.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|solutionrelative:presentation\\globalprocurement.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\presentation\\globalprocurement.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|solutionrelative:presentation\\globalprocurement.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\presentation\\globalprocurement.webapi\\globalprocurement.webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|solutionrelative:presentation\\globalprocurement.webapi\\globalprocurement.webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\abstracts\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\abstracts\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\abstracts\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\abstracts\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\abstracts\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\abstracts\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\products\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\products\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\products\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\products\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\products\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\products\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\concreters\\services\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\concreters\\services\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\concreters\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\concreters\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\presentation\\globalprocurement.webapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|solutionrelative:presentation\\globalprocurement.webapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\presentation\\globalprocurement.webapi\\controllers\\basketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|solutionrelative:presentation\\globalprocurement.webapi\\controllers\\basketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\concreters\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\concreters\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\concreters\\services\\basketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\concreters\\services\\basketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\concreters\\services\\wishlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\concreters\\services\\wishlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\concreters\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\concreters\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\concreters\\repositories\\readrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\concreters\\repositories\\readrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\concreters\\repositories\\orders\\orderwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\concreters\\repositories\\orders\\orderwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\concreters\\repositories\\orders\\orderreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\concreters\\repositories\\orders\\orderreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\concreters\\repositories\\orders\\orderitemwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\concreters\\repositories\\orders\\orderitemwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\concreters\\repositories\\orders\\orderitemreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\concreters\\repositories\\orders\\orderitemreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\context\\globalprocurementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\context\\globalprocurementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\configurations\\orderitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\configurations\\orderitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\infrastructure\\globalprocurement.persistence\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4EF867-E041-4236-9A3C-72E1F23B4F28}|Infrastructure\\GlobalProcurement.Persistence\\GlobalProcurement.Persistence.csproj|solutionrelative:infrastructure\\globalprocurement.persistence\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\presentation\\globalprocurement.webapi\\controllers\\wishlistscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|solutionrelative:presentation\\globalprocurement.webapi\\controllers\\wishlistscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\presentation\\globalprocurement.webapi\\controllers\\adminscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D71BBB-9B06-4CB1-B188-54AD30B588C5}|Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.csproj|solutionrelative:presentation\\globalprocurement.webapi\\controllers\\adminscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\user\\getuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\user\\getuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\user\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\user\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\user\\resetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\user\\resetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\user\\loginuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\user\\loginuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\user\\forgotpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\user\\forgotpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\user\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\user\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\account\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\account\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B9D7C34-12FA-4D3B-AB56-7C6E5F4A3210}|Core\\GlobalProcurement.Domain\\GlobalProcurement.Domain.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B9D7C34-12FA-4D3B-AB56-7C6E5F4A3210}|Core\\GlobalProcurement.Domain\\GlobalProcurement.Domain.csproj|solutionrelative:core\\globalprocurement.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B9D7C34-12FA-4D3B-AB56-7C6E5F4A3210}|Core\\GlobalProcurement.Domain\\GlobalProcurement.Domain.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B9D7C34-12FA-4D3B-AB56-7C6E5F4A3210}|Core\\GlobalProcurement.Domain\\GlobalProcurement.Domain.csproj|solutionrelative:core\\globalprocurement.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\order\\confirmedorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\order\\confirmedorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\products\\productfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\products\\productfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\order\\orderfilterrange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\order\\orderfilterrange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\profiles\\productprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\profiles\\productprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\products\\productmeasuredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\products\\productmeasuredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\order\\confirmedorderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\order\\confirmedorderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\abstracts\\repositories\\orders\\iorderitemwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\abstracts\\repositories\\orders\\iorderitemwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\abstracts\\repositories\\orders\\iorderreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\abstracts\\repositories\\orders\\iorderreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\abstracts\\repositories\\orders\\iorderitemreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\abstracts\\repositories\\orders\\iorderitemreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\abstracts\\repositories\\orders\\iorderwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\abstracts\\repositories\\orders\\iorderwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B9D7C34-12FA-4D3B-AB56-7C6E5F4A3210}|Core\\GlobalProcurement.Domain\\GlobalProcurement.Domain.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.domain\\entities\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B9D7C34-12FA-4D3B-AB56-7C6E5F4A3210}|Core\\GlobalProcurement.Domain\\GlobalProcurement.Domain.csproj|solutionrelative:core\\globalprocurement.domain\\entities\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B9D7C34-12FA-4D3B-AB56-7C6E5F4A3210}|Core\\GlobalProcurement.Domain\\GlobalProcurement.Domain.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B9D7C34-12FA-4D3B-AB56-7C6E5F4A3210}|Core\\GlobalProcurement.Domain\\GlobalProcurement.Domain.csproj|solutionrelative:core\\globalprocurement.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\basket\\createbasketitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\basket\\createbasketitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\basket\\createbasketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\basket\\createbasketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\basket\\basketitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\basket\\basketitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\abstracts\\services\\ibasketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\abstracts\\services\\ibasketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\abstracts\\services\\iwishlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\abstracts\\services\\iwishlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\basket\\userbasketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\basket\\userbasketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\account\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\account\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\profiles\\basketprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\profiles\\basketprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\account\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\account\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\basket\\basketcheckoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\basket\\basketcheckoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|c:\\users\\gulco\\source\\repos\\globalprocurement\\core\\globalprocurement.application\\dtos\\basket\\basketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E3A2D9B-6C71-4F28-88B2-0A1F5F2E9C34}|Core\\GlobalProcurement.Application\\GlobalProcurement.Application.csproj|solutionrelative:core\\globalprocurement.application\\dtos\\basket\\basketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 2,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChangePasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\ChangePasswordDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\User\\ChangePasswordDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\ChangePasswordDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\User\\ChangePasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:15:45.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GetUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\GetUserDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\User\\GetUserDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\GetUserDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\User\\GetUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:56:01.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Products\\CreateProductDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Products\\CreateProductDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Products\\CreateProductDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Products\\CreateProductDto.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAqwDYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T05:39:51.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\User\\CreateUserDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\CreateUserDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\User\\CreateUserDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:55:06.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UpdateProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Products\\UpdateProductDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Products\\UpdateProductDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Products\\UpdateProductDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Products\\UpdateProductDto.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAADwvxcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T07:15:22.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Products\\ProductDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Products\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Products\\ProductDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Products\\ProductDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T05:39:58.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Services\\IOrderService.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Abstracts\\Services\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Services\\IOrderService.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Abstracts\\Services\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:04:23.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Presentation\\GlobalProcurement.WebApi\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Presentation\\GlobalProcurement.WebApi\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:17:29.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Abstracts\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Services\\IProductService.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Abstracts\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:01:19.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\UserService.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\UserService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowEsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:28:06.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "Presentation\\GlobalProcurement.WebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Program.cs",
+              "RelativeToolTip": "Presentation\\GlobalProcurement.WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T10:35:55.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Abstracts\\Services\\IUserService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Services\\IUserService.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Abstracts\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:33:53.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Presentation\\GlobalProcurement.WebApi\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Presentation\\GlobalProcurement.WebApi\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAEABAAAAAAAAAAAmwFMBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:13:06.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ContactService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\ContactService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\ContactService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\ContactService.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\ContactService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:26:00.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LoginUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\LoginUserDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\User\\LoginUserDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\LoginUserDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\User\\LoginUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:56:22.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\OrderService.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\OrderService.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAwwJkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:04:07.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "Presentation\\GlobalProcurement.WebApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\appsettings.json",
+              "RelativeToolTip": "Presentation\\GlobalProcurement.WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-31T07:05:43.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GlobalProcurement.WebApi.http",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.http",
+              "RelativeDocumentMoniker": "Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.http",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.http",
+              "RelativeToolTip": "Presentation\\GlobalProcurement.WebApi\\GlobalProcurement.WebApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-01T07:12:14.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Services\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Abstracts\\Services\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Services\\ICategoryService.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Abstracts\\Services\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T08:29:15.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Presentation\\GlobalProcurement.WebApi\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Presentation\\GlobalProcurement.WebApi\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAQwAsBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:03:55.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\ProductService.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\ProductService.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwDsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:59:53.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ResetPasswordRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\ResetPasswordRequestDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\User\\ResetPasswordRequestDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\ResetPasswordRequestDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\User\\ResetPasswordRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:54:27.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ForgotPasswordRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\ForgotPasswordRequestDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\User\\ForgotPasswordRequestDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\ForgotPasswordRequestDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\User\\ForgotPasswordRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:57:35.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UpdateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\UpdateUserDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\User\\UpdateUserDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\User\\UpdateUserDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\User\\UpdateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:21:50.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BasketsController.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Controllers\\BasketsController.cs",
+              "RelativeDocumentMoniker": "Presentation\\GlobalProcurement.WebApi\\Controllers\\BasketsController.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Controllers\\BasketsController.cs",
+              "RelativeToolTip": "Presentation\\GlobalProcurement.WebApi\\Controllers\\BasketsController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAwwIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:05:21.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Account\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Account\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Account\\RegisterDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Account\\RegisterDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:05:27.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Domain\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Domain\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Domain\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Domain\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:48:18.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAAwKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:29:54.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Domain\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Domain\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:31.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ConfirmedOrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Order\\ConfirmedOrderDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Order\\ConfirmedOrderDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Order\\ConfirmedOrderDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Order\\ConfirmedOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:01:18.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductFilterDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Products\\ProductFilterDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Products\\ProductFilterDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Products\\ProductFilterDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Products\\ProductFilterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T12:47:49.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "OrderFilterRange.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Order\\OrderFilterRange.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Order\\OrderFilterRange.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Order\\OrderFilterRange.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Order\\OrderFilterRange.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:10:11.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BasketService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\BasketService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\BasketService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\BasketService.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\BasketService.cs",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAAwDEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:51:18.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\AdminService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\AdminService.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\AdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:23:43.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WishlistService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\WishlistService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\WishlistService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\WishlistService.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Services\\WishlistService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvxAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T13:01:30.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ProductProfile.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Profiles\\ProductProfile.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Profiles\\ProductProfile.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Profiles\\ProductProfile.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Profiles\\ProductProfile.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwB8AAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T05:40:26.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ProductMeasureDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Products\\ProductMeasureDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Products\\ProductMeasureDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Products\\ProductMeasureDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Products\\ProductMeasureDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T07:15:14.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ConfirmedOrderItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Order\\ConfirmedOrderItemDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Order\\ConfirmedOrderItemDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Order\\ConfirmedOrderItemDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Order\\ConfirmedOrderItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:01:32.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\ServiceRegistration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\ServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\ServiceRegistration.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\ServiceRegistration.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwEIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:05:46.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\ReadRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\ReadRepository.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\ReadRepository.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\ReadRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:13:18.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderWriteRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderWriteRepository.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderWriteRepository.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:58:34.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrderReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderReadRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderReadRepository.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderReadRepository.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:58:31.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderItemWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderItemWriteRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderItemWriteRepository.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderItemWriteRepository.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderItemWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:58:27.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OrderItemReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderItemReadRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderItemReadRepository.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderItemReadRepository.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Concreters\\Repositories\\Orders\\OrderItemReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:58:21.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IOrderItemWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderItemWriteRepository.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderItemWriteRepository.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderItemWriteRepository.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderItemWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:56:34.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IOrderReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderReadRepository.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderReadRepository.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderReadRepository.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:56:41.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IOrderItemReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderItemReadRepository.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderItemReadRepository.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderItemReadRepository.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderItemReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:56:17.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IOrderWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderWriteRepository.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderWriteRepository.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderWriteRepository.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Abstracts\\Repositories\\Orders\\IOrderWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:56:45.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GlobalProcurementDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Context\\GlobalProcurementDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Context\\GlobalProcurementDbContext.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Context\\GlobalProcurementDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Context\\GlobalProcurementDbContext.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAswDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:51:21.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OrderItemConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Configurations\\OrderItemConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Configurations\\OrderItemConfiguration.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Configurations\\OrderItemConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Configurations\\OrderItemConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:51:11.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Configurations\\OrderConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\GlobalProcurement.Persistence\\Configurations\\OrderConfiguration.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Infrastructure\\GlobalProcurement.Persistence\\Configurations\\OrderConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\GlobalProcurement.Persistence\\Configurations\\OrderConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:50:53.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Domain\\Entities\\Admin.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Domain\\Entities\\Admin.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Domain\\Entities\\Admin.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Domain\\Entities\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:50:12.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Domain\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:46:06.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CreateBasketItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Basket\\CreateBasketItemDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Basket\\CreateBasketItemDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Basket\\CreateBasketItemDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Basket\\CreateBasketItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:31:56.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "WishlistsController.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Controllers\\WishlistsController.cs",
+              "RelativeDocumentMoniker": "Presentation\\GlobalProcurement.WebApi\\Controllers\\WishlistsController.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Controllers\\WishlistsController.cs",
+              "RelativeToolTip": "Presentation\\GlobalProcurement.WebApi\\Controllers\\WishlistsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwBwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T13:05:37.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AdminsController.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Controllers\\AdminsController.cs",
+              "RelativeDocumentMoniker": "Presentation\\GlobalProcurement.WebApi\\Controllers\\AdminsController.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\Controllers\\AdminsController.cs",
+              "RelativeToolTip": "Presentation\\GlobalProcurement.WebApi\\Controllers\\AdminsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T06:23:52.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CreateBasketDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Basket\\CreateBasketDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Basket\\CreateBasketDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Basket\\CreateBasketDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Basket\\CreateBasketDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:32:20.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "BasketItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Basket\\BasketItemDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Basket\\BasketItemDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Basket\\BasketItemDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Basket\\BasketItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:26:31.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IBasketService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Services\\IBasketService.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Abstracts\\Services\\IBasketService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Services\\IBasketService.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Abstracts\\Services\\IBasketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:45:00.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IWishlistService.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Services\\IWishlistService.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Abstracts\\Services\\IWishlistService.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Abstracts\\Services\\IWishlistService.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Abstracts\\Services\\IWishlistService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T13:04:45.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "UserBasketDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Basket\\UserBasketDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Basket\\UserBasketDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Basket\\UserBasketDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Basket\\UserBasketDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:53:25.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Account\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Account\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Account\\LoginDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Account\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:23:32.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "BasketProfile.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Profiles\\BasketProfile.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Profiles\\BasketProfile.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Profiles\\BasketProfile.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Profiles\\BasketProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:32:42.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "TokenResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Account\\TokenResponseDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Account\\TokenResponseDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Account\\TokenResponseDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Account\\TokenResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:24:02.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "BasketCheckoutDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Basket\\BasketCheckoutDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Basket\\BasketCheckoutDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Basket\\BasketCheckoutDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Basket\\BasketCheckoutDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:45:45.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "BasketDto.cs",
+              "DocumentMoniker": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Basket\\BasketDto.cs",
+              "RelativeDocumentMoniker": "Core\\GlobalProcurement.Application\\Dtos\\Basket\\BasketDto.cs",
+              "ToolTip": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Core\\GlobalProcurement.Application\\Dtos\\Basket\\BasketDto.cs",
+              "RelativeToolTip": "Core\\GlobalProcurement.Application\\Dtos\\Basket\\BasketDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:31:32.333Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

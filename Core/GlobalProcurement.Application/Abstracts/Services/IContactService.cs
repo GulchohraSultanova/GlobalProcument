@@ -1,0 +1,15 @@
+﻿using GlobalProcurement.Application.Dtos.Contact;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace GlobalProcurement.Application.Absrtacts.Services
+{
+    public interface IContactService
+    {
+        Task<ContactDto> CreateUserInfoAsync(CreateContactDto createContacDto);
+        Task<List<ContactDto>> GetAllUsersAsync();
+    }
+}

@@ -1,0 +1,3009 @@
+{
+  "Version": 1,
+  "Hash": "GTc7dZNDWWwOu9L9BVSXv2HiSmMq6TCV3fLTnREFznc=",
+  "Source": "GlobalProcurement.WebApi",
+  "BasePath": "_content/GlobalProcurement.WebApi",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "GlobalProcurement.WebApi\\wwwroot",
+      "Source": "GlobalProcurement.WebApi",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\category_images\\8cc5d195-c565-47e0-b941-2e34c49915cb.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/category_images/8cc5d195-c565-47e0-b941-2e34c49915cb#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ghpeylfbhe",
+      "Integrity": "hP74eH94/jlymgPB7BZpyKqZYPU3ESgXhtPVsxWLrg0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\category_images\\8cc5d195-c565-47e0-b941-2e34c49915cb.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\category_images\\ccd04205-959e-4777-8944-b2ca0ae9611b.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/category_images/ccd04205-959e-4777-8944-b2ca0ae9611b#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ghpeylfbhe",
+      "Integrity": "hP74eH94/jlymgPB7BZpyKqZYPU3ESgXhtPVsxWLrg0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\category_images\\ccd04205-959e-4777-8944-b2ca0ae9611b.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\00d5295e-0f7a-47b8-a5b1-9083ad8b4e07.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/00d5295e-0f7a-47b8-a5b1-9083ad8b4e07#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\00d5295e-0f7a-47b8-a5b1-9083ad8b4e07.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\081e31d6-391b-4240-9267-b147ae8097a3.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/081e31d6-391b-4240-9267-b147ae8097a3#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\081e31d6-391b-4240-9267-b147ae8097a3.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\0b9d6744-e4a1-457c-af59-250484dfa551.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/0b9d6744-e4a1-457c-af59-250484dfa551#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\0b9d6744-e4a1-457c-af59-250484dfa551.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\0eaed775-3a54-4c87-845d-6f390bff8922.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/0eaed775-3a54-4c87-845d-6f390bff8922#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\0eaed775-3a54-4c87-845d-6f390bff8922.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\149b9155-8c10-4e88-b16b-b2f18262c439.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/149b9155-8c10-4e88-b16b-b2f18262c439#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\149b9155-8c10-4e88-b16b-b2f18262c439.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\15cd496c-3c7b-48aa-9167-bef7fbf4bbad.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/15cd496c-3c7b-48aa-9167-bef7fbf4bbad#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\15cd496c-3c7b-48aa-9167-bef7fbf4bbad.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\1db0d28a-39e8-4287-9e92-b08dbd2fbfe6.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/1db0d28a-39e8-4287-9e92-b08dbd2fbfe6#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "u0fv246hng",
+      "Integrity": "zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\1db0d28a-39e8-4287-9e92-b08dbd2fbfe6.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\3be6518e-b879-427d-abbd-baa296a4987a.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/3be6518e-b879-427d-abbd-baa296a4987a#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\3be6518e-b879-427d-abbd-baa296a4987a.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\481d0839-fd98-43bb-bea8-d880912f4fd4.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/481d0839-fd98-43bb-bea8-d880912f4fd4#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\481d0839-fd98-43bb-bea8-d880912f4fd4.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\501fbf0a-9606-4037-878c-2ba8b7b24160.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/501fbf0a-9606-4037-878c-2ba8b7b24160#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\501fbf0a-9606-4037-878c-2ba8b7b24160.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\51fedc8a-26da-48d8-a8a6-58e05d41b561.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/51fedc8a-26da-48d8-a8a6-58e05d41b561#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\51fedc8a-26da-48d8-a8a6-58e05d41b561.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\5ff2d5ad-bfc6-4b51-9b16-68bf9d1b2c15.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/5ff2d5ad-bfc6-4b51-9b16-68bf9d1b2c15#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0q77vk5j49",
+      "Integrity": "KH5ZhrTH/P+yl0E1A2ueNTd4gIdDh0JpCDEW3bVFO1g=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\5ff2d5ad-bfc6-4b51-9b16-68bf9d1b2c15.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\66c4fc12-9455-41f0-a805-8b41489d2828.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/66c4fc12-9455-41f0-a805-8b41489d2828#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "u0fv246hng",
+      "Integrity": "zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\66c4fc12-9455-41f0-a805-8b41489d2828.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\73d267c8-1d8d-433f-af12-a76605422a32.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/73d267c8-1d8d-433f-af12-a76605422a32#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "u0fv246hng",
+      "Integrity": "zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\73d267c8-1d8d-433f-af12-a76605422a32.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\825f8c6e-65cd-44df-87f7-eb9f7d6c659d.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/825f8c6e-65cd-44df-87f7-eb9f7d6c659d#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\825f8c6e-65cd-44df-87f7-eb9f7d6c659d.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\87dca8fb-0da7-41d3-9b16-31402b2761bb.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/87dca8fb-0da7-41d3-9b16-31402b2761bb#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "u0fv246hng",
+      "Integrity": "zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\87dca8fb-0da7-41d3-9b16-31402b2761bb.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\8b66ec3f-0943-4b38-b152-4b915e2f3d51.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/8b66ec3f-0943-4b38-b152-4b915e2f3d51#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\8b66ec3f-0943-4b38-b152-4b915e2f3d51.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\8ffec0ac-760a-4671-9dce-06c2551f0138.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/8ffec0ac-760a-4671-9dce-06c2551f0138#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\8ffec0ac-760a-4671-9dce-06c2551f0138.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\9c0b84b7-cc8a-49c1-8dce-de3524e04a0f.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/9c0b84b7-cc8a-49c1-8dce-de3524e04a0f#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "u0fv246hng",
+      "Integrity": "zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\9c0b84b7-cc8a-49c1-8dce-de3524e04a0f.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\c0ca0c01-fe39-4bb5-864e-d1b38a3c261f.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/c0ca0c01-fe39-4bb5-864e-d1b38a3c261f#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\c0ca0c01-fe39-4bb5-864e-d1b38a3c261f.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\c146de6d-85b5-4d78-a8ee-4b4c19fe55a4.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/c146de6d-85b5-4d78-a8ee-4b4c19fe55a4#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "u0fv246hng",
+      "Integrity": "zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\c146de6d-85b5-4d78-a8ee-4b4c19fe55a4.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\cb0137e5-3efe-4a6f-ac67-f7bc42f30bc4.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/cb0137e5-3efe-4a6f-ac67-f7bc42f30bc4#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\cb0137e5-3efe-4a6f-ac67-f7bc42f30bc4.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\d31259e8-8132-495f-adba-26b0d4728547.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/d31259e8-8132-495f-adba-26b0d4728547#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\d31259e8-8132-495f-adba-26b0d4728547.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\e2107439-32ba-4bcc-a8de-564b599f756d.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/e2107439-32ba-4bcc-a8de-564b599f756d#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\e2107439-32ba-4bcc-a8de-564b599f756d.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\e2342cc4-3ceb-467f-8545-5789f632a8da.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/e2342cc4-3ceb-467f-8545-5789f632a8da#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "u0fv246hng",
+      "Integrity": "zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\e2342cc4-3ceb-467f-8545-5789f632a8da.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\e6c9e3f5-e9a1-4ee4-a8af-c0643f87d94d.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/e6c9e3f5-e9a1-4ee4-a8af-c0643f87d94d#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0q77vk5j49",
+      "Integrity": "KH5ZhrTH/P+yl0E1A2ueNTd4gIdDh0JpCDEW3bVFO1g=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\e6c9e3f5-e9a1-4ee4-a8af-c0643f87d94d.webp"
+    },
+    {
+      "Identity": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\f0a70d55-7c5c-4ebb-9470-deb87f74a3f0.webp",
+      "SourceId": "GlobalProcurement.WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\",
+      "BasePath": "_content/GlobalProcurement.WebApi",
+      "RelativePath": "files/product_images/f0a70d55-7c5c-4ebb-9470-deb87f74a3f0#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ex36a9kyw3",
+      "Integrity": "nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\product_images\\f0a70d55-7c5c-4ebb-9470-deb87f74a3f0.webp"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "files/category_images/8cc5d195-c565-47e0-b941-2e34c49915cb.ghpeylfbhe.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\category_images\\8cc5d195-c565-47e0-b941-2e34c49915cb.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5024"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hP74eH94/jlymgPB7BZpyKqZYPU3ESgXhtPVsxWLrg0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 10:57:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ghpeylfbhe"
+        },
+        {
+          "Name": "label",
+          "Value": "files/category_images/8cc5d195-c565-47e0-b941-2e34c49915cb.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hP74eH94/jlymgPB7BZpyKqZYPU3ESgXhtPVsxWLrg0="
+        }
+      ]
+    },
+    {
+      "Route": "files/category_images/8cc5d195-c565-47e0-b941-2e34c49915cb.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\category_images\\8cc5d195-c565-47e0-b941-2e34c49915cb.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5024"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hP74eH94/jlymgPB7BZpyKqZYPU3ESgXhtPVsxWLrg0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 10:57:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hP74eH94/jlymgPB7BZpyKqZYPU3ESgXhtPVsxWLrg0="
+        }
+      ]
+    },
+    {
+      "Route": "files/category_images/ccd04205-959e-4777-8944-b2ca0ae9611b.ghpeylfbhe.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\category_images\\ccd04205-959e-4777-8944-b2ca0ae9611b.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5024"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hP74eH94/jlymgPB7BZpyKqZYPU3ESgXhtPVsxWLrg0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 10:57:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ghpeylfbhe"
+        },
+        {
+          "Name": "label",
+          "Value": "files/category_images/ccd04205-959e-4777-8944-b2ca0ae9611b.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hP74eH94/jlymgPB7BZpyKqZYPU3ESgXhtPVsxWLrg0="
+        }
+      ]
+    },
+    {
+      "Route": "files/category_images/ccd04205-959e-4777-8944-b2ca0ae9611b.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\category_images\\ccd04205-959e-4777-8944-b2ca0ae9611b.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5024"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hP74eH94/jlymgPB7BZpyKqZYPU3ESgXhtPVsxWLrg0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 10:57:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hP74eH94/jlymgPB7BZpyKqZYPU3ESgXhtPVsxWLrg0="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/00d5295e-0f7a-47b8-a5b1-9083ad8b4e07.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\00d5295e-0f7a-47b8-a5b1-9083ad8b4e07.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 07:43:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/00d5295e-0f7a-47b8-a5b1-9083ad8b4e07.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/00d5295e-0f7a-47b8-a5b1-9083ad8b4e07.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\00d5295e-0f7a-47b8-a5b1-9083ad8b4e07.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 07:43:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/081e31d6-391b-4240-9267-b147ae8097a3.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\081e31d6-391b-4240-9267-b147ae8097a3.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:37:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/081e31d6-391b-4240-9267-b147ae8097a3.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/081e31d6-391b-4240-9267-b147ae8097a3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\081e31d6-391b-4240-9267-b147ae8097a3.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:37:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/0b9d6744-e4a1-457c-af59-250484dfa551.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\0b9d6744-e4a1-457c-af59-250484dfa551.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 30 Jul 2025 11:01:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/0b9d6744-e4a1-457c-af59-250484dfa551.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/0b9d6744-e4a1-457c-af59-250484dfa551.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\0b9d6744-e4a1-457c-af59-250484dfa551.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 30 Jul 2025 11:01:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/0eaed775-3a54-4c87-845d-6f390bff8922.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\0eaed775-3a54-4c87-845d-6f390bff8922.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 11:56:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/0eaed775-3a54-4c87-845d-6f390bff8922.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/0eaed775-3a54-4c87-845d-6f390bff8922.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\0eaed775-3a54-4c87-845d-6f390bff8922.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 11:56:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/149b9155-8c10-4e88-b16b-b2f18262c439.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\149b9155-8c10-4e88-b16b-b2f18262c439.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/149b9155-8c10-4e88-b16b-b2f18262c439.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/149b9155-8c10-4e88-b16b-b2f18262c439.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\149b9155-8c10-4e88-b16b-b2f18262c439.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/15cd496c-3c7b-48aa-9167-bef7fbf4bbad.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\15cd496c-3c7b-48aa-9167-bef7fbf4bbad.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/15cd496c-3c7b-48aa-9167-bef7fbf4bbad.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/15cd496c-3c7b-48aa-9167-bef7fbf4bbad.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\15cd496c-3c7b-48aa-9167-bef7fbf4bbad.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/1db0d28a-39e8-4287-9e92-b08dbd2fbfe6.u0fv246hng.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\1db0d28a-39e8-4287-9e92-b08dbd2fbfe6.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:32:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u0fv246hng"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/1db0d28a-39e8-4287-9e92-b08dbd2fbfe6.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/1db0d28a-39e8-4287-9e92-b08dbd2fbfe6.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\1db0d28a-39e8-4287-9e92-b08dbd2fbfe6.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:32:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/3be6518e-b879-427d-abbd-baa296a4987a.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\3be6518e-b879-427d-abbd-baa296a4987a.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/3be6518e-b879-427d-abbd-baa296a4987a.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/3be6518e-b879-427d-abbd-baa296a4987a.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\3be6518e-b879-427d-abbd-baa296a4987a.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/481d0839-fd98-43bb-bea8-d880912f4fd4.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\481d0839-fd98-43bb-bea8-d880912f4fd4.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:41:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/481d0839-fd98-43bb-bea8-d880912f4fd4.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/481d0839-fd98-43bb-bea8-d880912f4fd4.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\481d0839-fd98-43bb-bea8-d880912f4fd4.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:41:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/501fbf0a-9606-4037-878c-2ba8b7b24160.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\501fbf0a-9606-4037-878c-2ba8b7b24160.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/501fbf0a-9606-4037-878c-2ba8b7b24160.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/501fbf0a-9606-4037-878c-2ba8b7b24160.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\501fbf0a-9606-4037-878c-2ba8b7b24160.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/51fedc8a-26da-48d8-a8a6-58e05d41b561.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\51fedc8a-26da-48d8-a8a6-58e05d41b561.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 07:43:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/51fedc8a-26da-48d8-a8a6-58e05d41b561.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/51fedc8a-26da-48d8-a8a6-58e05d41b561.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\51fedc8a-26da-48d8-a8a6-58e05d41b561.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 07:43:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/5ff2d5ad-bfc6-4b51-9b16-68bf9d1b2c15.0q77vk5j49.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\5ff2d5ad-bfc6-4b51-9b16-68bf9d1b2c15.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3574"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KH5ZhrTH/P+yl0E1A2ueNTd4gIdDh0JpCDEW3bVFO1g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 11:35:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0q77vk5j49"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/5ff2d5ad-bfc6-4b51-9b16-68bf9d1b2c15.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KH5ZhrTH/P+yl0E1A2ueNTd4gIdDh0JpCDEW3bVFO1g="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/5ff2d5ad-bfc6-4b51-9b16-68bf9d1b2c15.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\5ff2d5ad-bfc6-4b51-9b16-68bf9d1b2c15.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3574"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KH5ZhrTH/P+yl0E1A2ueNTd4gIdDh0JpCDEW3bVFO1g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 11:35:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KH5ZhrTH/P+yl0E1A2ueNTd4gIdDh0JpCDEW3bVFO1g="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/66c4fc12-9455-41f0-a805-8b41489d2828.u0fv246hng.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\66c4fc12-9455-41f0-a805-8b41489d2828.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 11:50:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u0fv246hng"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/66c4fc12-9455-41f0-a805-8b41489d2828.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/66c4fc12-9455-41f0-a805-8b41489d2828.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\66c4fc12-9455-41f0-a805-8b41489d2828.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 11:50:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/73d267c8-1d8d-433f-af12-a76605422a32.u0fv246hng.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\73d267c8-1d8d-433f-af12-a76605422a32.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 07:25:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u0fv246hng"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/73d267c8-1d8d-433f-af12-a76605422a32.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/73d267c8-1d8d-433f-af12-a76605422a32.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\73d267c8-1d8d-433f-af12-a76605422a32.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 07:25:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/825f8c6e-65cd-44df-87f7-eb9f7d6c659d.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\825f8c6e-65cd-44df-87f7-eb9f7d6c659d.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:41:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/825f8c6e-65cd-44df-87f7-eb9f7d6c659d.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/825f8c6e-65cd-44df-87f7-eb9f7d6c659d.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\825f8c6e-65cd-44df-87f7-eb9f7d6c659d.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:41:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/87dca8fb-0da7-41d3-9b16-31402b2761bb.u0fv246hng.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\87dca8fb-0da7-41d3-9b16-31402b2761bb.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:34:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u0fv246hng"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/87dca8fb-0da7-41d3-9b16-31402b2761bb.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/87dca8fb-0da7-41d3-9b16-31402b2761bb.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\87dca8fb-0da7-41d3-9b16-31402b2761bb.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:34:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/8b66ec3f-0943-4b38-b152-4b915e2f3d51.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\8b66ec3f-0943-4b38-b152-4b915e2f3d51.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/8b66ec3f-0943-4b38-b152-4b915e2f3d51.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/8b66ec3f-0943-4b38-b152-4b915e2f3d51.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\8b66ec3f-0943-4b38-b152-4b915e2f3d51.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/8ffec0ac-760a-4671-9dce-06c2551f0138.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\8ffec0ac-760a-4671-9dce-06c2551f0138.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/8ffec0ac-760a-4671-9dce-06c2551f0138.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/8ffec0ac-760a-4671-9dce-06c2551f0138.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\8ffec0ac-760a-4671-9dce-06c2551f0138.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/9c0b84b7-cc8a-49c1-8dce-de3524e04a0f.u0fv246hng.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\9c0b84b7-cc8a-49c1-8dce-de3524e04a0f.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 11:50:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u0fv246hng"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/9c0b84b7-cc8a-49c1-8dce-de3524e04a0f.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/9c0b84b7-cc8a-49c1-8dce-de3524e04a0f.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\9c0b84b7-cc8a-49c1-8dce-de3524e04a0f.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 11:50:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/c0ca0c01-fe39-4bb5-864e-d1b38a3c261f.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\c0ca0c01-fe39-4bb5-864e-d1b38a3c261f.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/c0ca0c01-fe39-4bb5-864e-d1b38a3c261f.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/c0ca0c01-fe39-4bb5-864e-d1b38a3c261f.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\c0ca0c01-fe39-4bb5-864e-d1b38a3c261f.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/c146de6d-85b5-4d78-a8ee-4b4c19fe55a4.u0fv246hng.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\c146de6d-85b5-4d78-a8ee-4b4c19fe55a4.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:32:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u0fv246hng"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/c146de6d-85b5-4d78-a8ee-4b4c19fe55a4.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/c146de6d-85b5-4d78-a8ee-4b4c19fe55a4.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\c146de6d-85b5-4d78-a8ee-4b4c19fe55a4.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:32:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/cb0137e5-3efe-4a6f-ac67-f7bc42f30bc4.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\cb0137e5-3efe-4a6f-ac67-f7bc42f30bc4.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 07:41:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/cb0137e5-3efe-4a6f-ac67-f7bc42f30bc4.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/cb0137e5-3efe-4a6f-ac67-f7bc42f30bc4.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\cb0137e5-3efe-4a6f-ac67-f7bc42f30bc4.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 07:41:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/d31259e8-8132-495f-adba-26b0d4728547.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\d31259e8-8132-495f-adba-26b0d4728547.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/d31259e8-8132-495f-adba-26b0d4728547.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/d31259e8-8132-495f-adba-26b0d4728547.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\d31259e8-8132-495f-adba-26b0d4728547.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:21:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/e2107439-32ba-4bcc-a8de-564b599f756d.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\e2107439-32ba-4bcc-a8de-564b599f756d.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 30 Jul 2025 11:01:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/e2107439-32ba-4bcc-a8de-564b599f756d.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/e2107439-32ba-4bcc-a8de-564b599f756d.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\e2107439-32ba-4bcc-a8de-564b599f756d.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 30 Jul 2025 11:01:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/e2342cc4-3ceb-467f-8545-5789f632a8da.u0fv246hng.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\e2342cc4-3ceb-467f-8545-5789f632a8da.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:32:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u0fv246hng"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/e2342cc4-3ceb-467f-8545-5789f632a8da.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/e2342cc4-3ceb-467f-8545-5789f632a8da.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\e2342cc4-3ceb-467f-8545-5789f632a8da.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 29 Jul 2025 12:32:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zs+nmgzFtLEaWSlRCZTbCPdnOFZUUgqGpf1k3ZMAi14="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/e6c9e3f5-e9a1-4ee4-a8af-c0643f87d94d.0q77vk5j49.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\e6c9e3f5-e9a1-4ee4-a8af-c0643f87d94d.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3574"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KH5ZhrTH/P+yl0E1A2ueNTd4gIdDh0JpCDEW3bVFO1g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 07:41:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0q77vk5j49"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/e6c9e3f5-e9a1-4ee4-a8af-c0643f87d94d.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KH5ZhrTH/P+yl0E1A2ueNTd4gIdDh0JpCDEW3bVFO1g="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/e6c9e3f5-e9a1-4ee4-a8af-c0643f87d94d.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\e6c9e3f5-e9a1-4ee4-a8af-c0643f87d94d.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3574"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KH5ZhrTH/P+yl0E1A2ueNTd4gIdDh0JpCDEW3bVFO1g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 07:41:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KH5ZhrTH/P+yl0E1A2ueNTd4gIdDh0JpCDEW3bVFO1g="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/f0a70d55-7c5c-4ebb-9470-deb87f74a3f0.ex36a9kyw3.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\f0a70d55-7c5c-4ebb-9470-deb87f74a3f0.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 07:25:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ex36a9kyw3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/product_images/f0a70d55-7c5c-4ebb-9470-deb87f74a3f0.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    },
+    {
+      "Route": "files/product_images/f0a70d55-7c5c-4ebb-9470-deb87f74a3f0.webp",
+      "AssetFile": "C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement.WebApi\\wwwroot\\files\\product_images\\f0a70d55-7c5c-4ebb-9470-deb87f74a3f0.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 07:25:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nthN2pV7gMu2C9TRYIYr/pAK6CRZDxijReB6TVkSou8="
+        }
+      ]
+    }
+  ]
+}

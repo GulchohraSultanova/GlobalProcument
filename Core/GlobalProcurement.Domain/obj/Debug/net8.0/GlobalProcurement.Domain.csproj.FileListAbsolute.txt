@@ -1,0 +1,14 @@
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\bin\Debug\net8.0\GlobalProcurement.Domain.deps.json
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\bin\Debug\net8.0\GlobalProcurement.Domain.runtimeconfig.json
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\bin\Debug\net8.0\GlobalProcurement.Domain.dll
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\bin\Debug\net8.0\GlobalProcurement.Domain.pdb
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\obj\Debug\net8.0\GlobalProcurement.Domain.csproj.AssemblyReference.cache
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\obj\Debug\net8.0\GlobalProcurement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\obj\Debug\net8.0\GlobalProcurement.Domain.AssemblyInfoInputs.cache
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\obj\Debug\net8.0\GlobalProcurement.Domain.AssemblyInfo.cs
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\obj\Debug\net8.0\GlobalProcurement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\obj\Debug\net8.0\GlobalProcurement.Domain.dll
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\obj\Debug\net8.0\refint\GlobalProcurement.Domain.dll
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\obj\Debug\net8.0\GlobalProcurement.Domain.pdb
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\obj\Debug\net8.0\GlobalProcurement.Domain.genruntimeconfig.cache
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Domain\obj\Debug\net8.0\ref\GlobalProcurement.Domain.dll

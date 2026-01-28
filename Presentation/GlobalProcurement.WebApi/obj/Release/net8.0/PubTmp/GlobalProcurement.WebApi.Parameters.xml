@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="IIS Web Application Name" description="" value="globalpro-001-site1" tags="IisApp">
+    <parameterEntry kind="ProviderPath" scope="IisApp" match="^C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement\.WebApi\\obj\\Release\\net8\.0\\PubTmp\\Out\\$" />
+  </parameter>
+  <parameter name="GlobalProcurement.Persistence.Context.GlobalProcurementDbContext" description="" value="Data Source=SQL1004.site4now.net;Initial Catalog=db_abc6ad_globaldb;User Id=db_abc6ad_globaldb_admin;Password=Shayis16_;" tags="dbfullsql">
+    <parameterEntry kind="ProviderPath" scope="dbfullsql" match="^C:\\Users\\gulco\\source\\repos\\GlobalProcurement\\Presentation\\GlobalProcurement\.WebApi\\obj\\Release\\net8\.0\\PubTmp\\EFSQLScripts\\GlobalProcurement\.Persistence\.Context\.GlobalProcurementDbContext\.sql$" />
+  </parameter>
+</parameters>

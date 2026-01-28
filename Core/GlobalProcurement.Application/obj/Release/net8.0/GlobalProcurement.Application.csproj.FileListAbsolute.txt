@@ -1,0 +1,17 @@
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\bin\Release\net8.0\GlobalProcurement.Application.deps.json
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\bin\Release\net8.0\GlobalProcurement.Application.runtimeconfig.json
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\bin\Release\net8.0\GlobalProcurement.Application.dll
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\bin\Release\net8.0\GlobalProcurement.Application.pdb
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\bin\Release\net8.0\GlobalProcurement.Domain.dll
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\bin\Release\net8.0\GlobalProcurement.Domain.pdb
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\obj\Release\net8.0\GlobalProcurement.Application.csproj.AssemblyReference.cache
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\obj\Release\net8.0\GlobalProcurement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\obj\Release\net8.0\GlobalProcurement.Application.AssemblyInfoInputs.cache
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\obj\Release\net8.0\GlobalProcurement.Application.AssemblyInfo.cs
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\obj\Release\net8.0\GlobalProcurement.Application.csproj.CoreCompileInputs.cache
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\obj\Release\net8.0\GlobalPr.8D061C01.Up2Date
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\obj\Release\net8.0\GlobalProcurement.Application.dll
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\obj\Release\net8.0\refint\GlobalProcurement.Application.dll
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\obj\Release\net8.0\GlobalProcurement.Application.pdb
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\obj\Release\net8.0\GlobalProcurement.Application.genruntimeconfig.cache
+C:\Users\gulco\source\repos\GlobalProcurement\Core\GlobalProcurement.Application\obj\Release\net8.0\ref\GlobalProcurement.Application.dll
